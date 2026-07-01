@@ -147,7 +147,7 @@ ecommerce_analysis/
 > Replace the image below after uploading your dashboard.
 
 ```md
-![Dashboard](dashboard_preview.png)
+![Dashboard Preview](outputs/dashboard/Ecommerce_Dashboard.png)
 ```
 
 ---
